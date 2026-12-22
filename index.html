@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Música para DAW - Tienda</title>
+    <link rel="stylesheet" type="text/css" href="estilo.css">
+</head>
+
+<body>
+    <h1 class="titulo">
+        <img src="imagenes/partitura.avif" alt="partitura">
+        <span>Música para DAW</span>
+        <img src="imagenes/partitura.avif" alt="partitura">
+    </h1>
+    
+    <form action="tienda" method="post">
+
+        <label for="cd"><strong>CD:</strong></label>
+        <select name="cd" id="cd">
+            <option>Yuan | The Guo Brothers | China | $14.95</option>
+            <option>Drums of Passion | Babatunde Olatunji | Nigeria | $16.95</option>
+            <option>Kaira | Tounami Diabate | Mali | $16.95</option>
+            <option>The Lion is Loose | Eliades Ochoa | Cuba | $13.95</option>
+            <option>Dance the Devil Away | Outback | Australia | $14.95</option>
+            <option>Record of Changes | Samulnori | Korea | $12.95</option>
+            <option>Djelika | Tounami Diabate | Mali | $14.95</option>
+            <option>Rapture | Nusrat Fateh Ali Khan | Pakistan | $12.95</option>
+            <option>Cesaria Evora | Cesaria Evora | Cape Verde | $16.95</option>
+            <option>DAA | GSTIC | Spain | $50.00</option>
+        </select>
+    
+            
+        <label for="cantidad"><strong>Cantidad:</strong></label>
+        <input type="number" name="cantidad" id="cantidad" value="1" required>
+
+        <!-- Se manda el formulario con nombre anhadir -->
+        <input type="submit" name="anhadir" value="Añadir al carrito">
+        
+        <!-- Se manda el formulario con nombre verCarrito -->
+        <input type="submit" name="verCarrito" value="Ver carrito">
+            
+    </form>
+</body>
+</html>
